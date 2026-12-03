@@ -1,4 +1,4 @@
 (function(root,factory){const value=factory();if(typeof module==='object'&&module.exports)module.exports=value;root.EmergencyIssues=value})(typeof globalThis==='object'?globalThis:this,function(){
 'use strict';
-return Object.freeze({schemaVersion:2,reviewedAt:'2026-12-02T16:05:52.000Z',issues:Object.freeze([])});
+return Object.freeze({schemaVersion:2,reviewedAt:'2026-12-03T18:06:31.000Z',issues:Object.freeze([])});
 });
