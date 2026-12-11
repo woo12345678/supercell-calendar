@@ -860,8 +860,8 @@
     },
     {
       "path": "emergency-issues.js",
-      "bytes": 2944,
-      "sha256": "ce6f3a5ba6078ee72c681de23c07a94c61ec095de1d3352e73e874ee56c93a22"
+      "bytes": 2123,
+      "sha256": "4f19dca88c3131d91039f43e0913f017d87dcb4c28d9f912c2401616b07d9f65"
     },
     {
       "path": "emergency.css",
@@ -891,7 +891,7 @@
     {
       "path": "index.html",
       "bytes": 30295,
-      "sha256": "cefd23384d60f1883526e7f39dbb30c12ec7c1550c1d8e832955efb357cf2d4e"
+      "sha256": "a9f62055d224e97f96bac847cae6a15380b0100ab15211a4e45f67bab62024e5"
     },
     {
       "path": "instant-training-core.js",
@@ -926,7 +926,7 @@
     {
       "path": "pwa.js",
       "bytes": 2969,
-      "sha256": "866b57acefdb310c12e9632c196a0111dbfe48d4493969eac44ddd499c1c2239"
+      "sha256": "8b0c0b2d9422d1ac5d63b241e7aafb87e726083b63f8ad16b33d483576a242e5"
     },
     {
       "path": "readability.css",
@@ -946,7 +946,7 @@
     {
       "path": "service-worker.js",
       "bytes": 6610,
-      "sha256": "a18ff26016be21a59f790b7e5d4a3c3387dda53f8504db889c42fa0b84ac81b3"
+      "sha256": "49030e38700a25385e0c450373090875f4aff19b381bd8f120dc3fad479a7a62"
     },
     {
       "path": "spend-core.js",
