@@ -860,8 +860,8 @@
     },
     {
       "path": "emergency-issues.js",
-      "bytes": 1298,
-      "sha256": "c531d2f00324dfa35e25edad9aaea4d7f7149d4ad2923e819b531ef8824a39be"
+      "bytes": 1294,
+      "sha256": "d6fa891a7f23a10814f8a3dee5842593774ce835222804880a31802669dd81d1"
     },
     {
       "path": "emergency.css",
@@ -891,7 +891,7 @@
     {
       "path": "index.html",
       "bytes": 30295,
-      "sha256": "82b292ee9d8ad9fe32c1e02bd4d712bb479676f3cde5c199f898bb7796476e78"
+      "sha256": "763a6a4b61c0581b619762f2f871e37cf83ff09c514ab2a7849597e9c70fb6dc"
     },
     {
       "path": "instant-training-core.js",
@@ -926,7 +926,7 @@
     {
       "path": "pwa.js",
       "bytes": 2969,
-      "sha256": "f51763aeae117891c782e5dc38ace76f55de3e60831dff3a308434bd9e3e0eb4"
+      "sha256": "4861118db4a70418a09c376814febbcea16c524ef2a00a237df2c2abfec415ce"
     },
     {
       "path": "readability.css",
@@ -946,7 +946,7 @@
     {
       "path": "service-worker.js",
       "bytes": 6610,
-      "sha256": "1afae1efc705bdd717c58a6283af7b6b8473053f64a6bf321921fc269691b002"
+      "sha256": "f829508f6ca88a9d9f0b43998a7c10f9b3b5e74ffce181e51a3af014948b7b8d"
     },
     {
       "path": "spend-core.js",
@@ -980,8 +980,8 @@
     },
     {
       "path": "supercell-games.js",
-      "bytes": 148143,
-      "sha256": "11f86b9804023f967e1eac37eb887d0ccee41be9eed1307bbb1453f8e7e9f8bb"
+      "bytes": 148967,
+      "sha256": "3132e08b19c476ce840003cc7f677320b7bc8a5f71135af91f2f314622c030bc"
     },
     {
       "path": "user-calendar-core.js",
