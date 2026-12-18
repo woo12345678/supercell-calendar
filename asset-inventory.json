@@ -840,8 +840,8 @@
     },
     {
       "path": "calendar-core.js",
-      "bytes": 104058,
-      "sha256": "8883aeff622f71300449117ba68a2b077ab15139fd9b7df2513f960c98ab97aa"
+      "bytes": 106158,
+      "sha256": "adba15fce300e7e53d3403c1ee93a98a1f22233fbf4e7b71aaf9ccc042695536"
     },
     {
       "path": "daily-brief.css",
@@ -855,13 +855,13 @@
     },
     {
       "path": "emergency-core.js",
-      "bytes": 6534,
-      "sha256": "5d48b6546e9d528cc0a645cf20fb4b22700aebaf15d6e8151dd05bd7027265f4"
+      "bytes": 6587,
+      "sha256": "cbafb24d5959dbf85f89d6821f11be904fce27087985159ed38e06934b5b569f"
     },
     {
       "path": "emergency-issues.js",
-      "bytes": 1294,
-      "sha256": "d6fa891a7f23a10814f8a3dee5842593774ce835222804880a31802669dd81d1"
+      "bytes": 2325,
+      "sha256": "9c74e16c3b2621d9b9d2e7e76e7d774032de135dd616b2bbc16701cf9a6b30b7"
     },
     {
       "path": "emergency.css",
@@ -870,8 +870,8 @@
     },
     {
       "path": "emergency.js",
-      "bytes": 6089,
-      "sha256": "51fc2818946a06a94575f92bf494926345569f80e16e5be07c899f0469505f55"
+      "bytes": 6195,
+      "sha256": "b438da426f12b9a0cf8ca7e9c4ea92f1873491ec64e83acff4d0315ab92a6779"
     },
     {
       "path": "entity-images.css",
@@ -891,7 +891,7 @@
     {
       "path": "index.html",
       "bytes": 30295,
-      "sha256": "763a6a4b61c0581b619762f2f871e37cf83ff09c514ab2a7849597e9c70fb6dc"
+      "sha256": "a50c39bbac234e9e7f0be52609ccaa169f02d91b36a60d3938bc5f920c607dcd"
     },
     {
       "path": "instant-training-core.js",
@@ -926,7 +926,7 @@
     {
       "path": "pwa.js",
       "bytes": 2969,
-      "sha256": "4861118db4a70418a09c376814febbcea16c524ef2a00a237df2c2abfec415ce"
+      "sha256": "8b7375305b213c0b66323d055e6a52f7a74629d6a6258c64fe2a4cb9634b1884"
     },
     {
       "path": "readability.css",
@@ -946,7 +946,7 @@
     {
       "path": "service-worker.js",
       "bytes": 6610,
-      "sha256": "f829508f6ca88a9d9f0b43998a7c10f9b3b5e74ffce181e51a3af014948b7b8d"
+      "sha256": "05f401cdc1a0afb11d4117db13cd49cb3230da8b0ec302445a70b5e288c3b7ae"
     },
     {
       "path": "spend-core.js",
@@ -980,8 +980,8 @@
     },
     {
       "path": "supercell-games.js",
-      "bytes": 148967,
-      "sha256": "3132e08b19c476ce840003cc7f677320b7bc8a5f71135af91f2f314622c030bc"
+      "bytes": 151676,
+      "sha256": "2ee8c3940062df88722c88e036b41a0e80f251ee97c20f000824e52cfe378b72"
     },
     {
       "path": "user-calendar-core.js",
